@@ -1,0 +1,4 @@
+/CHPT/local/
+.env
+.env.*
+!.env.example
